@@ -2,7 +2,7 @@
 
 A premium single-page web application built with Python Flask and plain vanilla HTML, JavaScript, and CSS that fetches the Google Cloud BigQuery release notes feed and lets you instantly draft, format, and broadcast updates to Twitter / X.
 
-![Screenshot of the App](https://raw.githubusercontent.com/username/repo/main/static/img/screenshot.png) <!-- Replace with your screenshot link -->
+![Screenshot of the App](./screenshot.jpg)
 
 ## 🌟 Key Features
 
